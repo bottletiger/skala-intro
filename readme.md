@@ -24,3 +24,8 @@ git config --global init.defaultBranch main
 ```bash
 git branch -M main
 ```
+
+### 원격 저장소(Remote Repository) 연결 확인하기
+```bash
+git remote -v
+```
